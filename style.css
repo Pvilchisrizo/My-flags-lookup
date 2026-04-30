@@ -1,0 +1,12 @@
+body{
+    font-family: sans-serif;
+}
+
+input {
+    font-size: 24px;
+    min-width: 420px;
+}
+
+.country-info img{
+    max-width: 400px;
+}
